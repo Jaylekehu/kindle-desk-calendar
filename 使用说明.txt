@@ -1,0 +1,30 @@
+KT3 离线农历台历
+适用 Kindle 入门版第八代（KT3），适配目标为固件 5.14.1、已安装 KUAL 的设备，竖屏使用。
+
+在 Mac 上安装
+1. 解压整个 ZIP。如果 Kindle 上正在运行 KOReader，先通过菜单退出。用支持数据传输的 USB 线连接 Kindle，等待它出现在访达。
+2. 双击「安装到Kindle.command」。也可以在终端输入 bash 和一个空格，把该文件从访达拖入，然后按回车。
+3. 已安装 KOReader 的设备直接复用。仅安装 KUAL 的设备由 Mac 下载 KOReader 官方稳定版 kindlepw2，并按官方发布值校验 SHA-256。请为此下载保持 Mac 联网。报错后可以重试。
+4. 提示安装完成后，在访达安全弹出 Kindle，回到书库，打开 KUAL，点「桌面台历」。第一次使用 KOReader 时，如有语言等初始设置，先完成设置。
+5. 若 KUAL 已经打开，退出再打开以刷新菜单。若已进入 KOReader，可从其菜单选择「桌面台历」。
+
+手动安装或使用已有离线安装包
+若已安装 KOReader，只需复制两项目录。将本包的 extensions/kt3calendar 放在 Kindle 的 extensions/ 下，将 koreader/plugins/kt3calendar.koplugin 放在 Kindle 的 koreader/plugins/ 下。只复制这两个子目录，以保留原设置。
+若仅有 KUAL，先从 https://github.com/koreader/koreader/releases 下载文件名以 koreader-kindlepw2- 开头的 ZIP。将其中 koreader 和 extensions 的内容按原层级合并到 Kindle 根目录，然后复制上面两项。也可以在另一台电脑下载后用 USB 安装。
+
+操作与显示
+顶部左右箭头或左右滑动切换月份；点左右箭头之间的「今」回本月。星期日为首列，休息日为浅灰，调休上班日为深色并标「班」。法定假期安排中的休息日标「休」。
+语录上方的倒计时按北京时间计算到下一段已收录放假的首日，仅包含公告放假安排。
+本地收录 107 句语录和 24 条小知识、冷知识，共 131 条。每天首次进入、跨日或点「换一句」，都会优先随机选取本轮没看过的句子。看遍一轮后再重新抽取。同一天再次进入会记住当前语录。时间以设备时钟为准。
+时间和电量与语录出处同行，位于出处左侧。时间使用北京时间，电量来自 Kindle。进入或唤醒时立即读取，此后在清醒状态下每刻钟更新一次；休眠期间暂停。
+本地数据含 1901–2100 年农历及 2007–2027 年休班安排；未收录的年份在页面上提示。每次只读当前年份，不需要联网。
+左下角「退出」返回 KOReader，从 KOReader 的退出菜单可回到 Kindle。若需移除台历，退出 KOReader 后通过 USB 删除上面两个台历子目录即可。与 KOReader 共用的运行文件可以保留。
+
+首次真机检查
+断开 Wi-Fi，打开台历。2027 年 2 月 6 日应显示「春节」「休」，2 月 14 日应显示「班」。检查月份切换、换句及退出后原生书库是否可用。
+插件在运行时安排北京时间次日零点刷新，也在收到唤醒事件时校时。在台历页按电源键正常休眠，使用 KOReader 休眠界面的设备会保留台历画面，在电量右侧显示小锁。按电源键唤醒后小锁消失。退出台历后恢复 KOReader 的原有休眠样式。在 Kindle 原生系统接管锁屏的机型上，实际画面由系统决定。本版由 KUAL 手动启动，未配置重启自启或深度休眠中的定时唤醒。
+
+项目
+KOReader 和 KUAL 启动接口 https://github.com/koreader/koreader
+农历资料 lunar-javascript https://github.com/6tail/lunar-javascript
+休班资料 holiday-cn https://github.com/NateScarlet/holiday-cn

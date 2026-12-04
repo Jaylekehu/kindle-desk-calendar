@@ -1,0 +1,10 @@
+{
+  "items": [
+    {
+      "name": "桌面台历",
+      "priority": 0,
+      "action": "/bin/sh",
+      "params": "/mnt/us/extensions/kt3calendar/start.sh"
+    }
+  ]
+}
